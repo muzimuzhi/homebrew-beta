@@ -2,7 +2,7 @@ cask "texstudio@all2" do
   arch arm: "-m1"
 
   version "4.9.11alpha2"
-  sha256 arm:   "dc79920c374519998efc39647195ae7871c8e0d3aa93ee164631c0a0dfd577f2"
+  sha256 arm: "dc79920c374519998efc39647195ae7871c8e0d3aa93ee164631c0a0dfd577f2"
 
   url "https://github.com/texstudio-org/texstudio/releases/download/#{version}/texstudio-#{version}-osx#{arch}.zip"
   name "TeXstudio"
